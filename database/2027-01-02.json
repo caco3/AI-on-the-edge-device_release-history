@@ -1,0 +1,126 @@
+{
+    "11.3.1 - Intermediate Digits": {
+        "firmware.bin": 2674,
+        "html.zip": 2510
+    },
+    "12.0.1": {
+        "firmware.bin": 4896,
+        "html-from-11.3.1.zip": 4006,
+        "initial_esp32_setup.zip": 3766,
+        "update.zip": 3016
+    },
+    "13.0.8": {
+        "initial_esp32_setup__13.0.8.zip": 3817,
+        "update__13.0.8.zip": 4148
+    },
+    "14.0.3": {
+        "AI-on-the-edge-device__manual-setup__v14.0.3.zip": 1794,
+        "AI-on-the-edge-device__remote-setup__v14.0.3.zip": 841,
+        "AI-on-the-edge-device__update__v14.0.3.zip": 2482
+    },
+    "15.0.1": {
+        "AI-on-the-edge-device__manual-setup__v15.0.1.zip": 443,
+        "AI-on-the-edge-device__remote-setup__v15.0.1.zip": 228,
+        "AI-on-the-edge-device__update__v15.0.1.zip": 908
+    },
+    "15.0.2": {
+        "AI-on-the-edge-device__manual-setup__v15.0.2.zip": 134,
+        "AI-on-the-edge-device__remote-setup__v15.0.2.zip": 72,
+        "AI-on-the-edge-device__update__v15.0.2.zip": 340
+    },
+    "15.0.3": {
+        "AI-on-the-edge-device__manual-setup__v15.0.3.zip": 1171,
+        "AI-on-the-edge-device__remote-setup__v15.0.3.zip": 1327,
+        "AI-on-the-edge-device__update__v15.0.3.zip": 1611
+    },
+    "15.1.0": {
+        "AI-on-the-edge-device__manual-setup__v15.1.0.zip": 1028,
+        "AI-on-the-edge-device__remote-setup__v15.1.0.zip": 449,
+        "AI-on-the-edge-device__update__v15.1.0.zip": 1422
+    },
+    "15.1.1": {
+        "AI-on-the-edge-device__manual-setup__v15.1.1.zip": 2531,
+        "AI-on-the-edge-device__remote-setup__v15.1.1.zip": 1052,
+        "AI-on-the-edge-device__update__v15.1.1.zip": 2825
+    },
+    "15.2.0": {
+        "AI-on-the-edge-device__manual-setup__v15.2.0.zip": 546,
+        "AI-on-the-edge-device__remote-setup__v15.2.0.zip": 235,
+        "AI-on-the-edge-device__update__v15.2.0.zip": 1003
+    },
+    "15.2.4": {
+        "AI-on-the-edge-device__manual-setup__v15.2.4.zip": 4405,
+        "AI-on-the-edge-device__remote-setup__v15.2.4.zip": 1928,
+        "AI-on-the-edge-device__update__v15.2.4.zip": 4705
+    },
+    "15.3.0": {
+        "AI-on-the-edge-device__manual-setup__v15.3.0.zip": 8410,
+        "AI-on-the-edge-device__remote-setup__v15.3.0.zip": 4282,
+        "AI-on-the-edge-device__update__v15.3.0.zip": 7795
+    },
+    "15.4.0": {
+        "AI-on-the-edge-device__manual-setup__v15.4.0.zip": 3398,
+        "AI-on-the-edge-device__remote-setup__v15.4.0.zip": 1993,
+        "AI-on-the-edge-device__update__v15.4.0.zip": 4625
+    },
+    "15.5.0": {
+        "AI-on-the-edge-device__manual-setup__v15.5.0.zip": 784,
+        "AI-on-the-edge-device__remote-setup__v15.5.0.zip": 399,
+        "AI-on-the-edge-device__update__v15.5.0.zip": 1686
+    },
+    "15.6.0": {
+        "AI-on-the-edge-device__manual-setup__v15.6.0.zip": 1219,
+        "AI-on-the-edge-device__remote-setup__v15.6.0.zip": 676,
+        "AI-on-the-edge-device__update__v15.6.0.zip": 2848
+    },
+    "15.7.0": {
+        "AI-on-the-edge-device__manual-setup__v15.7.0.zip": 18076,
+        "AI-on-the-edge-device__remote-setup__v15.7.0.zip": 10901,
+        "AI-on-the-edge-device__update__v15.7.0.zip": 17978
+    },
+    "16.0.0": {
+        "AI-on-the-edge-device__manual-setup__v16.0.0.zip": 12756,
+        "AI-on-the-edge-device__remote-setup__v16.0.0.zip": 8417,
+        "AI-on-the-edge-device__update__v16.0.0.zip": 15423
+    },
+    "16.0.0-RC1": {
+        "AI-on-the-edge-device__manual-setup__v16-0-0-RC1.zip": 198,
+        "AI-on-the-edge-device__remote-setup__v16-0-0-RC1.zip": 106,
+        "AI-on-the-edge-device__update__v16-0-0-RC1.zip": 505
+    },
+    "16.0.0-RC2": {
+        "AI-on-the-edge-device__manual-setup__16.0.0-RC2.zip": 58,
+        "AI-on-the-edge-device__remote-setup__16.0.0-RC2.zip": 40,
+        "AI-on-the-edge-device__update__16.0.0-RC2.zip": 178
+    },
+    "16.0.0-RC3": {
+        "AI-on-the-edge-device__manual-setup__v16.0.0-RC3.zip": 73,
+        "AI-on-the-edge-device__remote-setup__v16.0.0-RC3.zip": 54,
+        "AI-on-the-edge-device__update__v16.0.0-RC3.zip": 215
+    },
+    "16.0.0-RC4": {
+        "AI-on-the-edge-device__manual-setup__16.0.0-RC4.zip": 1505,
+        "AI-on-the-edge-device__remote-setup__16.0.0-RC4.zip": 940,
+        "AI-on-the-edge-device__update__16.0.0-RC4.zip": 2738
+    },
+    "16.0.0-RC5": {
+        "AI-on-the-edge-device__manual-setup__v16.0.0-RC5.zip": 2225,
+        "AI-on-the-edge-device__remote-setup__v16.0.0-RC5.zip": 2113,
+        "AI-on-the-edge-device__update__v16.0.0-RC5.zip": 4030
+    },
+    "16.0.0-RC7": {
+        "AI-on-the-edge-device__manual-setup__16.0.0-RC7.zip": 516,
+        "AI-on-the-edge-device__remote-setup__16.0.0-RC7.zip": 328,
+        "AI-on-the-edge-device__update__16.0.0-RC7.zip": 1157
+    },
+    "16.1.0": {
+        "AI-on-the-edge-device__manual-setup__v16.1.0.zip": 15323,
+        "AI-on-the-edge-device__remote-setup__v16.1.0.zip": 9783,
+        "AI-on-the-edge-device__update__v16.1.0.zip": 14493
+    },
+    "16.1.0-RC1": {
+        "AI-on-the-edge-device__manual-setup__v16.1.0-RC1_.71766e1.zip": 461,
+        "AI-on-the-edge-device__remote-setup__v16.1.0-RC1_.71766e1.zip": 331,
+        "AI-on-the-edge-device__update__v16.1.0-RC1_.71766e1.zip": 919
+    }
+}
